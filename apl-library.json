@@ -1,20 +1,20 @@
 {
-  "name": "strictprotocol",
-  "package": "strictprotocol",
-  "version": "1.0.0",
-  "title": "مكتبة strictprotocol — مكتبة strictprotocol للغة APL للغة APL",
-  "description": "مكتبة strictprotocol للغة APL. كلمات عربية للغة APL تلف حزمة strictprotocol.",
-  "entry": "strictprotocol_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "strictprotocol"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "strictprotocol"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-strictprotocol"
+ "name": "strictprotocol",
+ "package": "strictprotocol",
+ "version": "1.0.0",
+ "title": "مكتبة strictprotocol للغة APL",
+ "description": "مكتبة strictprotocol للغة APL. كلمات عربية للغة APL تلف حزمة strictprotocol.",
+ "entry": "strictprotocol_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "strictprotocol"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "strictprotocol"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-strictprotocol"
 }
