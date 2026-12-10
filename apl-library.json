@@ -3,7 +3,7 @@
  "package": "strictprotocol",
  "version": "1.0.0",
  "title": "مكتبة strictprotocol للغة APL",
- "description": "مكتبة strictprotocol للغة APL. كلمات عربية للغة APL تلف حزمة strictprotocol.",
+ "description": "تحقّق صارم من بروتوكولات الأنواع بأسماء عربية: التوقيعات والمراجع.",
  "entry": "strictprotocol_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
